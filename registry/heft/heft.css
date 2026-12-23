@@ -377,6 +377,8 @@
   background: color-mix(in srgb, var(--c) calc(var(--l) * 100%), var(--heft-shade));
 }
 .heft-chart-labels {
+  position: relative;
+  z-index: 1; /* over the floor's shadow, which reaches down here when the chart is turned */
   display: flex;
   justify-content: center;
   gap: 4px;
