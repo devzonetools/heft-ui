@@ -2826,10 +2826,13 @@
 .heft-pie g > path {
   fill: color-mix(in srgb, var(--c) calc(var(--l) * 100%), var(--heft-shade));
 }
-.heft-pie g > path[data-top] {
-  stroke: color-mix(in srgb, var(--c) 58%, var(--heft-shade));
+.heft-pie g > path:is([data-top], [data-edge]) {
+  stroke: color-mix(in srgb, var(--c) 45%, var(--heft-shade));
   stroke-width: 1.4;
   stroke-linejoin: round;
+}
+.heft-pie g > path[data-edge] {
+  fill: none;
 }
 .heft-pie g > .heft-pie-gap {
   fill: var(--heft-well);

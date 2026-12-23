@@ -53,6 +53,13 @@ function rim(from: number, to: number, drop: number, deep: number) {
   });
 }
 
+/** The line around that outside, so a pale slice stands out on a pale page. */
+function edge(from: number, to: number, drop: number) {
+  const a = Math.max(from, Math.PI / 2);
+  const b = Math.min(to, Math.PI * 1.5);
+  return b > a && <path d={draw([...arc(a, b, drop), ...arc(a, b, drop + DEEP).reverse()])} data-edge="" />;
+}
+
 export function HeftPie({ data, label, selected, defaultSelected = 0, onSelectedChange, formatValue = String, finish, accent, className = "", style }: HeftPieProps) {
   const [inner, setInner] = useState(defaultSelected);
   const current = selected ?? inner;
@@ -103,6 +110,7 @@ export function HeftPie({ data, label, selected, defaultSelected = 0, onSelected
         {slices.map((s) => s.i !== current && s.part > 0 && (
           <g key={s.label} onClick={() => pick(s.i)}>
             {rim(s.from, s.to, 0, DEEP).map((r) => <path key={r.d} d={r.d} style={paint(r.light)} />)}
+            {edge(s.from, s.to, 0)}
             <path d={draw([...(s.part > 0.999 ? [] : [[0, 0] as Point]), ...arc(s.from, s.to)])} style={paint(1 - (s.i % 3) * 0.09)} data-top="" />
           </g>
         ))}
@@ -114,6 +122,7 @@ export function HeftPie({ data, label, selected, defaultSelected = 0, onSelected
               .filter(([a, side]) => Math.cos(a) * side > 0.001)
               .map(([a, side]) => <path key={side} d={draw([[0, up], spot(a, up), spot(a), [0, 0]])} style={paint(lit(a + (side * Math.PI) / 2))} />)}
             {rim(one.from, one.to, up, DEEP).map((r) => <path key={r.d} d={r.d} style={paint(r.light)} />)}
+            {edge(one.from, one.to, up)}
             <path d={draw([...(whole ? [] : [[0, up] as Point]), ...arc(one.from, one.to, up)])} style={paint(1)} data-top="" />
           </g>
         )}
