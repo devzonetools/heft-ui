@@ -1,10 +1,10 @@
 # Heft UI
 
-Free 3D components for React, made with plain CSS. Buttons sink, dials turn, tabs step forward and dice roll.
+Free 3D components for React, made with plain CSS. Buttons sink, dials turn, stars rise and dice roll.
 
-[Try all 20 live](https://devzone.tools/ui)
+[Try all 32 live](https://devzone.tools/ui)
 
-![Twelve Heft UI components: button, rocker switch, dial, checkbox, text field, tabs, bar chart, stacked blocks, flip counter, dice, coin and flip card](docs/heft-ui.png)
+![Sixteen Heft UI components: button, rocker switch, dial, star rating, text field, select, tabs, accordion, pagination, gauge, bar chart, stacked blocks, flip counter, avatar, dice and coin](docs/heft-ui.png)
 
 ## Install
 
@@ -50,14 +50,31 @@ Every component page lists its options and lets you copy the code for the settin
 | [Checkbox](https://devzone.tools/ui/checkbox) | The tile presses in and the tick rises out of it. | `heft-checkbox` |
 | [Radio group](https://devzone.tools/ui/radio-group) | Pushing one peg down lifts the others back up. | `heft-radio` |
 | [Text field](https://devzone.tools/ui/text-field) | A slot cut into a solid plate. Its edge lights up while you type. | `heft-field` |
+| [Select](https://devzone.tools/ui/select) | A thick menu key. It opens the list your phone or computer already has. | `heft-select` |
+| [Text area](https://devzone.tools/ui/text-area) | A deep slot for longer text. It can count the letters for you. | `heft-textarea` |
+| [Star rating](https://devzone.tools/ui/star-rating) | Stars rise out of their slots, up to the one you pick. | `heft-rating` |
 
-### Layout and status
+### Layout
 
 | Component | What it does | Install name |
 |---|---|---|
 | [Tabs](https://devzone.tools/ui/tabs) | Folder tabs. The one you choose stands in front of the rest. | `heft-tabs` |
+| [Accordion](https://devzone.tools/ui/accordion) | Solid slabs that open one by one to show what is inside. | `heft-accordion` |
+| [Dialog](https://devzone.tools/ui/dialog) | A thick panel that drops in front of the page and waits for an answer. | `heft-dialog` |
+| [Tooltip](https://devzone.tools/ui/tooltip) | A small tag that pops up next to a button to explain it. | `heft-tooltip` |
+| [Pagination](https://devzone.tools/ui/pagination) | Keys for each page. The page you are on stays pressed. | `heft-pagination` |
+| [Steps](https://devzone.tools/ui/steps) | Pegs on a track that show how far along you are. | `heft-steps` |
+
+### Status and labels
+
+| Component | What it does | Install name |
+|---|---|---|
 | [Badge](https://devzone.tools/ui/badge) | A small raised label or count. It hops when the number changes. | `heft-badge` |
 | [Loader](https://devzone.tools/ui/loader) | Three blocks that hop in turn while people wait. | `heft-loader` |
+| [Notice](https://devzone.tools/ui/notice) | A solid message for good news, a warning or something to fix. | `heft-notice` |
+| [Gauge](https://devzone.tools/ui/gauge) | A needle that swings to the value, like a dashboard in a car. | `heft-gauge` |
+| [Avatar](https://devzone.tools/ui/avatar) | A raised token with a picture or initials, and a light for who is online. | `heft-avatar` |
+| [Keyboard key](https://devzone.tools/ui/keycap) | Shows a shortcut. The caps go down when you press the real keys. | `heft-keycap` |
 
 ### Charts and counters
 

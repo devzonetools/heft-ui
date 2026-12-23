@@ -166,6 +166,60 @@
       ]
     },
     {
+      "name": "heft-select",
+      "type": "registry:component",
+      "title": "Heft select",
+      "description": "A thick menu key. It opens the list your phone or computer already has.",
+      "files": [
+        {
+          "path": "registry/heft/heft-select.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-select.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-textarea",
+      "type": "registry:component",
+      "title": "Heft text area",
+      "description": "A deep slot for longer text. It can count the letters for you.",
+      "files": [
+        {
+          "path": "registry/heft/heft-textarea.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-textarea.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-rating",
+      "type": "registry:component",
+      "title": "Heft star rating",
+      "description": "Stars rise out of their slots, up to the one you pick.",
+      "files": [
+        {
+          "path": "registry/heft/heft-rating.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-rating.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
       "name": "heft-tabs",
       "type": "registry:component",
       "title": "Heft tabs",
@@ -175,6 +229,96 @@
           "path": "registry/heft/heft-tabs.tsx",
           "type": "registry:component",
           "target": "components/heft/heft-tabs.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-accordion",
+      "type": "registry:component",
+      "title": "Heft accordion",
+      "description": "Solid slabs that open one by one to show what is inside.",
+      "files": [
+        {
+          "path": "registry/heft/heft-accordion.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-accordion.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-dialog",
+      "type": "registry:component",
+      "title": "Heft dialog",
+      "description": "A thick panel that drops in front of the page and waits for an answer.",
+      "files": [
+        {
+          "path": "registry/heft/heft-dialog.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-dialog.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-tooltip",
+      "type": "registry:component",
+      "title": "Heft tooltip",
+      "description": "A small tag that pops up next to a button to explain it.",
+      "files": [
+        {
+          "path": "registry/heft/heft-tooltip.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-tooltip.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-pagination",
+      "type": "registry:component",
+      "title": "Heft pagination",
+      "description": "Keys for each page. The page you are on stays pressed.",
+      "files": [
+        {
+          "path": "registry/heft/heft-pagination.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-pagination.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-steps",
+      "type": "registry:component",
+      "title": "Heft steps",
+      "description": "Pegs on a track that show how far along you are.",
+      "files": [
+        {
+          "path": "registry/heft/heft-steps.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-steps.tsx"
         },
         {
           "path": "registry/heft/heft.css",
@@ -211,6 +355,78 @@
           "path": "registry/heft/heft-loader.tsx",
           "type": "registry:component",
           "target": "components/heft/heft-loader.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-notice",
+      "type": "registry:component",
+      "title": "Heft notice",
+      "description": "A solid message for good news, a warning or something to fix.",
+      "files": [
+        {
+          "path": "registry/heft/heft-notice.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-notice.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-gauge",
+      "type": "registry:component",
+      "title": "Heft gauge",
+      "description": "A needle that swings to the value, like a dashboard in a car.",
+      "files": [
+        {
+          "path": "registry/heft/heft-gauge.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-gauge.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-avatar",
+      "type": "registry:component",
+      "title": "Heft avatar",
+      "description": "A raised token with a picture or initials, and a light for who is online.",
+      "files": [
+        {
+          "path": "registry/heft/heft-avatar.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-avatar.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-keycap",
+      "type": "registry:component",
+      "title": "Heft keyboard key",
+      "description": "Shows a shortcut. The caps go down when you press the real keys.",
+      "files": [
+        {
+          "path": "registry/heft/heft-keycap.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-keycap.tsx"
         },
         {
           "path": "registry/heft/heft.css",
