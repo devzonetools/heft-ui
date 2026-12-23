@@ -2,9 +2,9 @@
 
 Free 3D components for React, made with plain CSS. Buttons sink, dials turn, stars rise and dice roll.
 
-[Try all 32 live](https://devzone.tools/ui)
+[Try all 47 live](https://devzone.tools/ui)
 
-![Sixteen Heft UI components: button, rocker switch, dial, star rating, text field, select, tabs, accordion, pagination, gauge, bar chart, stacked blocks, flip counter, avatar, dice and coin](docs/heft-ui.png)
+![Twenty Heft UI components: button, rocker switch, dial, lever, star rating, text field, code input, wheel picker, select, tabs, accordion, pagination, gauge, bar chart, pie chart, activity skyline, stacked blocks, flip counter, dice and book](docs/heft-ui.png)
 
 ## Install
 
@@ -42,6 +42,8 @@ Every component page lists its options and lets you copy the code for the settin
 | [Slider](https://devzone.tools/ui/slider) | A solid grip in a sunken track. A standard browser slider underneath. | `heft-slider` |
 | [Key group](https://devzone.tools/ui/key-group) | One choice from a few. The chosen key stays down, like an old radio. | `heft-keys` |
 | [Stepper](https://devzone.tools/ui/stepper) | Two keys and a number. Type it in or press up and down. | `heft-stepper` |
+| [Action menu](https://devzone.tools/ui/action-menu) | A key that opens a thick slab with a list of things to do. | `heft-menu` |
+| [Lever](https://devzone.tools/ui/lever) | Pull it down and it springs back. Good for refresh, draw or spin. | `heft-lever` |
 
 ### Form fields
 
@@ -53,6 +55,11 @@ Every component page lists its options and lets you copy the code for the settin
 | [Select](https://devzone.tools/ui/select) | A thick menu key. It opens the list your phone or computer already has. | `heft-select` |
 | [Text area](https://devzone.tools/ui/text-area) | A deep slot for longer text. It can count the letters for you. | `heft-textarea` |
 | [Star rating](https://devzone.tools/ui/star-rating) | Stars rise out of their slots, up to the one you pick. | `heft-rating` |
+| [Code input](https://devzone.tools/ui/code-input) | Sunken slots for a login code. Paste it and they all fill. | `heft-code` |
+| [Range slider](https://devzone.tools/ui/range-slider) | Two grips on one track, for a lowest and a highest value. | `heft-range` |
+| [Date picker](https://devzone.tools/ui/date-picker) | A desk calendar. The day you choose sinks in. | `heft-date` |
+| [Wheel picker](https://devzone.tools/ui/wheel-picker) | Drums you turn with a finger, for a time or a size. | `heft-wheel` |
+| [File tray](https://devzone.tools/ui/file-tray) | Drop a file on it and a sheet slides into the tray. | `heft-file` |
 
 ### Layout
 
@@ -64,6 +71,9 @@ Every component page lists its options and lets you copy the code for the settin
 | [Tooltip](https://devzone.tools/ui/tooltip) | A small tag that pops up next to a button to explain it. | `heft-tooltip` |
 | [Pagination](https://devzone.tools/ui/pagination) | Keys for each page. The page you are on stays pressed. | `heft-pagination` |
 | [Steps](https://devzone.tools/ui/steps) | Pegs on a track that show how far along you are. | `heft-steps` |
+| [Card](https://devzone.tools/ui/card) | A solid panel with room for a picture, words and buttons. | `heft-card` |
+| [Drawer](https://devzone.tools/ui/drawer) | Slides out from the side of the screen, handle and all. | `heft-drawer` |
+| [Table](https://devzone.tools/ui/table) | Raised rows in a tray. Press a heading to sort. | `heft-table` |
 
 ### Status and labels
 
@@ -75,6 +85,7 @@ Every component page lists its options and lets you copy the code for the settin
 | [Gauge](https://devzone.tools/ui/gauge) | A needle that swings to the value, like a dashboard in a car. | `heft-gauge` |
 | [Avatar](https://devzone.tools/ui/avatar) | A raised token with a picture or initials, and a light for who is online. | `heft-avatar` |
 | [Keyboard key](https://devzone.tools/ui/keycap) | Shows a shortcut. The caps go down when you press the real keys. | `heft-keycap` |
+| [Toast](https://devzone.tools/ui/toast) | A short message that pops up in the corner, then leaves. | `heft-toast` |
 
 ### Charts and counters
 
@@ -84,6 +95,8 @@ Every component page lists its options and lets you copy the code for the settin
 | [Stacked blocks](https://devzone.tools/ui/stacked-blocks) | Parts of one total as a tower. Pick a part and it slides out. | `heft-stack` |
 | [Flip counter](https://devzone.tools/ui/flip-counter) | Numbers on flaps that fall over, like an old station board. | `heft-counter` |
 | [Progress tube](https://devzone.tools/ui/progress-tube) | A glass tube that fills as the work gets done. | `heft-progress` |
+| [Pie chart](https://devzone.tools/ui/pie-chart) | A thick pie. Pick a slice and it lifts out. | `heft-pie` |
+| [Activity skyline](https://devzone.tools/ui/activity-skyline) | A year of days as a small city. Busy days stand tall. | `heft-skyline` |
 
 ### Cards and games
 
@@ -93,6 +106,8 @@ Every component page lists its options and lets you copy the code for the settin
 | [Flip card](https://devzone.tools/ui/flip-card) | Turns over to show its other side. Made for questions and answers. | `heft-flip-card` |
 | [Dice](https://devzone.tools/ui/dice) | Press the dice to roll them. The light moves across the faces. | `heft-dice` |
 | [Coin](https://devzone.tools/ui/coin) | Press it to flip. It spins, lands and tells your code the side. | `heft-coin` |
+| [Carousel](https://devzone.tools/ui/carousel) | Cards on a ring that turns when you swipe. | `heft-carousel` |
+| [Book](https://devzone.tools/ui/book) | A small book with pages that really turn. | `heft-book` |
 
 ## Change the look
 
