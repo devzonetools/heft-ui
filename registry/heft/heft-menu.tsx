@@ -51,10 +51,24 @@ export function HeftMenu({ label, items, align = "start", tone = "accent", disab
 
   useLayoutEffect(() => {
     if (!open || !list.current || !root.current) return;
-    /* Opens upwards when there is no room below but there is above. */
+    /* Opens upwards when there is no room below but there is above. A box that cuts off what sticks out counts too. */
     const key = root.current.getBoundingClientRect();
     const height = list.current.offsetHeight + 40;
-    list.current.dataset.side = key.bottom + height > window.innerHeight && key.top > height ? "top" : "bottom";
+    let top = 0;
+    let bottom = window.innerHeight;
+    for (let box = root.current.parentElement; box && box !== document.body; box = box.parentElement) {
+      if (getComputedStyle(box).overflowY === "visible") continue;
+      const edge = box.getBoundingClientRect();
+      top = Math.max(top, edge.top);
+      bottom = Math.min(bottom, edge.bottom);
+    }
+    const up = key.bottom + height > bottom && key.top - height > top;
+    list.current.dataset.side = up ? "top" : "bottom";
+    /* Still below the window: move the page until the whole menu shows. */
+    const hidden = key.bottom + height - window.innerHeight;
+    if (!up && hidden > 0) {
+      window.scrollBy({ top: Math.min(hidden, key.top), behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    }
     rows().at(first.current)?.focus({ preventScroll: true });
   }, [open]);
 
