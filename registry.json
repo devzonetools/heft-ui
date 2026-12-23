@@ -112,6 +112,114 @@
       ]
     },
     {
+      "name": "heft-checkbox",
+      "type": "registry:component",
+      "title": "Heft checkbox",
+      "description": "The tile presses in and the tick rises out of it.",
+      "files": [
+        {
+          "path": "registry/heft/heft-checkbox.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-checkbox.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-radio",
+      "type": "registry:component",
+      "title": "Heft radio group",
+      "description": "Pushing one peg down lifts the others back up.",
+      "files": [
+        {
+          "path": "registry/heft/heft-radio.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-radio.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-field",
+      "type": "registry:component",
+      "title": "Heft text field",
+      "description": "A slot cut into a solid plate. Its edge lights up while you type.",
+      "files": [
+        {
+          "path": "registry/heft/heft-field.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-field.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-tabs",
+      "type": "registry:component",
+      "title": "Heft tabs",
+      "description": "Folder tabs. The one you choose stands in front of the rest.",
+      "files": [
+        {
+          "path": "registry/heft/heft-tabs.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-tabs.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-badge",
+      "type": "registry:component",
+      "title": "Heft badge",
+      "description": "A small raised label or count. It hops when the number changes.",
+      "files": [
+        {
+          "path": "registry/heft/heft-badge.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-badge.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-loader",
+      "type": "registry:component",
+      "title": "Heft loader",
+      "description": "Three blocks that hop in turn while people wait.",
+      "files": [
+        {
+          "path": "registry/heft/heft-loader.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-loader.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
       "name": "heft-bar-chart",
       "type": "registry:component",
       "title": "Heft bar chart",

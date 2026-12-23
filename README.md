@@ -1,10 +1,10 @@
 # Heft UI
 
-Free 3D components for React, made with plain CSS. Buttons sink, dials turn and dice roll.
+Free 3D components for React, made with plain CSS. Buttons sink, dials turn, tabs step forward and dice roll.
 
-[Try all 14 live](https://devzone.tools/ui)
+[Try all 20 live](https://devzone.tools/ui)
 
-![Nine Heft UI components: button, rocker switch, dial, bar chart, stacked blocks, flip counter, dice, coin and flip card](docs/heft-ui.png)
+![Twelve Heft UI components: button, rocker switch, dial, checkbox, text field, tabs, bar chart, stacked blocks, flip counter, dice, coin and flip card](docs/heft-ui.png)
 
 ## Install
 
@@ -42,6 +42,22 @@ Every component page lists its options and lets you copy the code for the settin
 | [Slider](https://devzone.tools/ui/slider) | A solid grip in a sunken track. A standard browser slider underneath. | `heft-slider` |
 | [Key group](https://devzone.tools/ui/key-group) | One choice from a few. The chosen key stays down, like an old radio. | `heft-keys` |
 | [Stepper](https://devzone.tools/ui/stepper) | Two keys and a number. Type it in or press up and down. | `heft-stepper` |
+
+### Form fields
+
+| Component | What it does | Install name |
+|---|---|---|
+| [Checkbox](https://devzone.tools/ui/checkbox) | The tile presses in and the tick rises out of it. | `heft-checkbox` |
+| [Radio group](https://devzone.tools/ui/radio-group) | Pushing one peg down lifts the others back up. | `heft-radio` |
+| [Text field](https://devzone.tools/ui/text-field) | A slot cut into a solid plate. Its edge lights up while you type. | `heft-field` |
+
+### Layout and status
+
+| Component | What it does | Install name |
+|---|---|---|
+| [Tabs](https://devzone.tools/ui/tabs) | Folder tabs. The one you choose stands in front of the rest. | `heft-tabs` |
+| [Badge](https://devzone.tools/ui/badge) | A small raised label or count. It hops when the number changes. | `heft-badge` |
+| [Loader](https://devzone.tools/ui/loader) | Three blocks that hop in turn while people wait. | `heft-loader` |
 
 ### Charts and counters
 
