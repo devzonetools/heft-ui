@@ -1,0 +1,259 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "heft",
+  "homepage": "https://devzone.tools/ui",
+  "items": [
+    {
+      "name": "heft-button",
+      "type": "registry:component",
+      "title": "Heft button",
+      "description": "Sinks when you press it. Can stay down for on and off.",
+      "files": [
+        {
+          "path": "registry/heft/heft-button.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-button.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-switch",
+      "type": "registry:component",
+      "title": "Heft rocker switch",
+      "description": "Tips over its centre, so on and off differ in shape as well as colour.",
+      "files": [
+        {
+          "path": "registry/heft/heft-switch.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-switch.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-dial",
+      "type": "registry:component",
+      "title": "Heft dial",
+      "description": "Turn it with a finger, the mouse or the arrow keys.",
+      "files": [
+        {
+          "path": "registry/heft/heft-dial.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-dial.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-slider",
+      "type": "registry:component",
+      "title": "Heft slider",
+      "description": "A solid grip in a sunken track. A standard browser slider underneath.",
+      "files": [
+        {
+          "path": "registry/heft/heft-slider.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-slider.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-keys",
+      "type": "registry:component",
+      "title": "Heft key group",
+      "description": "One choice from a few. The chosen key stays down, like an old radio.",
+      "files": [
+        {
+          "path": "registry/heft/heft-keys.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-keys.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-stepper",
+      "type": "registry:component",
+      "title": "Heft stepper",
+      "description": "Two keys and a number. Type it in or press up and down.",
+      "files": [
+        {
+          "path": "registry/heft/heft-stepper.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-stepper.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-bar-chart",
+      "type": "registry:component",
+      "title": "Heft bar chart",
+      "description": "Drag sideways to look around it. Pick a bar to highlight it.",
+      "files": [
+        {
+          "path": "registry/heft/heft-bar-chart.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-bar-chart.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-stack",
+      "type": "registry:component",
+      "title": "Heft stacked blocks",
+      "description": "Parts of one total as a tower. Pick a part and it slides out.",
+      "files": [
+        {
+          "path": "registry/heft/heft-stack.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-stack.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-counter",
+      "type": "registry:component",
+      "title": "Heft flip counter",
+      "description": "Numbers on flaps that fall over, like an old station board.",
+      "files": [
+        {
+          "path": "registry/heft/heft-counter.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-counter.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-progress",
+      "type": "registry:component",
+      "title": "Heft progress tube",
+      "description": "A glass tube that fills as the work gets done.",
+      "files": [
+        {
+          "path": "registry/heft/heft-progress.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-progress.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-tilt-card",
+      "type": "registry:component",
+      "title": "Heft tilt card",
+      "description": "Leans towards your pointer, and its edge and shadow follow.",
+      "files": [
+        {
+          "path": "registry/heft/heft-tilt-card.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-tilt-card.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-flip-card",
+      "type": "registry:component",
+      "title": "Heft flip card",
+      "description": "Turns over to show its other side. Made for questions and answers.",
+      "files": [
+        {
+          "path": "registry/heft/heft-flip-card.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-flip-card.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-dice",
+      "type": "registry:component",
+      "title": "Heft dice",
+      "description": "Press the dice to roll them. The light moves across the faces.",
+      "files": [
+        {
+          "path": "registry/heft/heft-dice.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-dice.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    },
+    {
+      "name": "heft-coin",
+      "type": "registry:component",
+      "title": "Heft coin",
+      "description": "Press it to flip. It spins, lands and tells your code the side.",
+      "files": [
+        {
+          "path": "registry/heft/heft-coin.tsx",
+          "type": "registry:component",
+          "target": "components/heft/heft-coin.tsx"
+        },
+        {
+          "path": "registry/heft/heft.css",
+          "type": "registry:component",
+          "target": "components/heft/heft.css"
+        }
+      ]
+    }
+  ]
+}
